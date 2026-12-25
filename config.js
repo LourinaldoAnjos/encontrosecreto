@@ -3,7 +3,7 @@
 const CONFIGURACAO = {
   preco: "R$10,90",
   precoAnterior: "R$37,00", // Utilize somente se for um preço de referência verdadeiro.
-  checkout: "", // Cole o endereço HTTPS da Kiwify do ENCONTRO SECRETO.
+  checkout: "https://pay.kiwify.com.br/cjyzAnE", // Cole o endereço HTTPS da Kiwify do ENCONTRO SECRETO.
   responsavel: "Snateck", // Substitua pelo nome civil/empresarial do fornecedor, se aplicável.
   documento: "", // CPF ou CNPJ, conforme aplicável.
   enderecoComercial: "", // Endereço do fornecedor.
