@@ -1,0 +1,11 @@
+ENCONTRO SECRETO — PACOTE COMPLETO PARA HOSPEDAGEM
+
+1. Extraia o ZIP. O arquivo inicial é index.html.
+2. Edite config.js. Oferta: de R$37,00 por R$10,90. Confirme que o valor de referência é verdadeiro.
+3. Cole o link correto da Kiwify em checkout. Todos os botões serão atualizados automaticamente. Até lá, o botão não direciona para outro produto.
+4. Responsável e atendimento já configurados: Snateck e snateckloja@gmail.com. Complete os dados legais do fornecedor (nome civil/empresarial conforme o caso, CPF/CNPJ e endereço, conforme aplicável) antes de publicar. Os campos de documento e endereço ficam ocultos enquanto vazios. Os Termos de Uso e a Política de Privacidade usam esses dados.
+5. Confirme o ID do Pixel (copiado do código-base), as integrações e a política de privacidade. Rastreamento opcional só é carregado em HTTPS com checkout ativo e preferência favorável.
+6. Publique TODOS os arquivos e a pasta img/ juntos na raiz da hospedagem. O pacote inclui termos.html, privacidade.html, contato.html, favicon e logo.
+7. A seção de imagens exibe reflexões e cenas ilustrativas inspiradas no livro Encontro Secreto, não depoimentos de clientes. A imagem principal apresenta uma simulação ilustrativa da capa.
+8. Antes de divulgar: confira a oferta real, preencha os dados de fornecedor, revise as páginas jurídicas conforme sua operação, carregue o PDF na plataforma de vendas e teste o checkout, a entrega e o atendimento.
+9. A versão HTML independente, entregue à parte, contém as imagens e as páginas internas; nela a configuração está no início do código. A versão ZIP é recomendada para hospedar e editar.
