@@ -8,7 +8,7 @@ const CONFIGURACAO = {
   documento: "", // CPF ou CNPJ, conforme aplicável.
   enderecoComercial: "", // Endereço do fornecedor.
   contato: "snateckloja@gmail.com", // E-mail real de atendimento.
-  metaPixelId: "1335769267974944", // ID do código-base; confirme antes da publicação.
+  metaPixelId: "4712939855630971", // ID do código-base; confirme antes da publicação.
   ativarRastreamento: true,
   ativarUtmify: true
 };
